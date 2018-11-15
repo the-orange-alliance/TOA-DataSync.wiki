@@ -2,7 +2,7 @@
 [The Orange Alliance](https://theorangealliance.org) (TOA) supports live FTC events reporting team lists, match schedules, qualification match results, alliance selections, and elimination round results. This is accomplished by running the TOA DataSync uploader program in the background on the scoring system computer.
 
 If you are an FTC affiliate partner and want to report live event results, please do the following:
-  1. <b>Request a TOA Event Write Key</b> for your event by filling out this google form. Please do this at least a few days in advance of your event if possible. You will receive an email with your Event ID and Event API Write Key.
+  1. <b>Request a TOA Event Write Key</b> for your event by filling out [this google form](https://docs.google.com/forms/d/e/1FAIpQLSe6V7oj_lpfaTdgjUCrBg8P-ggnC_eh0vF6b01sMr9AOjF7_g/viewform). Please do this at least a few days in advance of your event if possible. You will receive an email with your Event ID and Event API Write Key.
   
   2. [<b>Download the latest release</b> of the TOA DataSync](https://github.com/orange-alliance/TOA-DataSync/releases). Download the zip file, copy it to the computer that will be running the FTC scoring system at your event, and uncompress it. The scoring system computer will need to have internet access to upload live event results.
 
