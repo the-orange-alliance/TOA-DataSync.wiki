@@ -1,5 +1,5 @@
 ## Command Line Arguments
-The Data Sync supports configuration through the command line, so users can write batch/bash scripts to have the DataSync automatically configure itself on launch.
+The DataSync supports configuration through the command line, so users can write batch/bash scripts to have the DataSync automatically configure itself on launch.
 ***
 
 ### Available Arguments
