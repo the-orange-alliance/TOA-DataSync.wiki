@@ -7,3 +7,7 @@ If you are an _FIRST_ Tech Challenge Affiliate Partner and want to report live e
   2. <b>Request a TOA Event Write Access</b> for your event by filling out [this google form](https://docs.google.com/forms/d/e/1FAIpQLSe6V7oj_lpfaTdgjUCrBg8P-ggnC_eh0vF6b01sMr9AOjF7_g/viewform). Please do this at least a few days in advance of your event if possible.
 
   3. <b>Start Syncing The Event</b> - open [upload.toa.events](http://upload.theorangealliance.org).
+
+## How to use Dual Division?
+Start the standard setup, in only one tab.
+We will take care of the rest 😜
